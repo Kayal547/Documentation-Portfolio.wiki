@@ -1,5 +1,7 @@
 # jAspire User Manual
 [Go to icon](###Icon)
+
+[Go to the last heading](###This-is-also-a-heading)
 ## Table of Contents
 
 | S. No. | Section |
@@ -48,3 +50,4 @@ Enjoy the song in
       <a href="https://www.youtube.com/watch?v=aDc02oKM2e4">
          <img src="https://img.youtube.com/vi/aDc02oKM2e4/0.jpg" style="width:100%;">
       </a>
+### This is also a heading
