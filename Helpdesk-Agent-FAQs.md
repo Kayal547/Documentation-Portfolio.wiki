@@ -1,12 +1,19 @@
 
-* * Raising a ticket
-* * Assigning a ticket
-* * Editing a ticket
-* * Closing a ticket
-* * Reopening a ticket
-* * Generating reports
+# Helpdesk Agent FAQs
+[Raising a ticket](#FA1)
 
-# Raising a ticket
+[Assigning a ticket](#FA2)
+
+[Editing a ticket](#FA3)
+
+[Closing a ticket](#FA4)
+
+[Reopening a ticket](#FA5)
+
+[Generating reports](#FA6)
+
+
+# <a name="FA1"></a> Raising a ticket
 **1. What should be done when a user calls to request support?**
 
 1. If the user is unable to raise a ticket, you can raise a new ticket after getting all the relevant details from them.
@@ -18,7 +25,7 @@
 4. A new ticket is opened.
 
 
-# Assigning a ticket
+# <a name="FA2"></a> Assigning a ticket
 **1. How should I assign a ticket to myself?**
 
 1. From the list of Open or Answered tickets, select and open the ticket that you want to assign to yourself.
@@ -39,7 +46,7 @@
 
 3. Select the department and enter the reasons, and click on **Transfer** to transfer the ticket.
 
-# Editing a ticket
+# <a name="FA3"></a> Editing a ticket
 **1. How to change the priority level of an open ticket?**
 
 1. Open the ticket that you want to modify and click on **Edit**.
@@ -48,7 +55,7 @@
 
 2. Make the necessary changes and mention the reason for editing. Click **Save**.
 
-# Closing a ticket
+# <a name="FA4"></a> Closing a ticket
 **1. What should I do if a user does not respond to requests for additional information?**
 
 1. If a user does not respond within 30 days, you can close the ticket stating that as the reason in your response.
@@ -57,7 +64,7 @@
 ![Reason field to enter reason](https://github.com/Kayal547/Documentation-Portfolio/blob/main/HFAQ5.png)
 
 
-# Reopening a ticket
+# <a name="FA5"></a> Reopening a ticket
 **1. What to do when a user calls to say that an issue persists after the ticket is closed?**
 
 1. You can reopen the ticket to get the issue fixed.
@@ -69,7 +76,7 @@
 4. Click on **Reopen** at the bottom of the page, and confirm when a pop-up window asks you to.
 5. The ticket is reopened.
 
-# Generating reports
+# <a name="FA6"></a> Generating reports
 **1. How to track the topics that require most support?**
 
 1. Go to **Dashboard** and choose the period for which you need data using the **Ticketing Activity Timeframe**.
