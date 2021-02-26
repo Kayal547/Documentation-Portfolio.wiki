@@ -1,5 +1,5 @@
 # jAspire User Manual
-[Go to icon](###Icon)
+[Go to icon](#head1234)
 
 [Go to the last heading](###This-is-also-a-heading)
 ## Table of Contents
@@ -41,7 +41,7 @@ interactive web content to aid student
  learning.
 
 
-### Icon
+### <a name="head1234"></a>Icon
 ![The tools icon](https://github.com/Kayal547/Documentation-Portfolio/blob/main/icon.png)
 For more details contact [kayal547@gmail.com](mailto:kayal547@gmail.com)
 
